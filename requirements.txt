@@ -1,0 +1,4 @@
+mcp>=1.0
+# HTTP transport runtime deps (pulled in by mcp, pinned explicitly for safety):
+uvicorn>=0.29
+starlette>=0.37

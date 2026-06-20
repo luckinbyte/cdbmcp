@@ -1,0 +1,20 @@
+{
+  "cdb_path": null,
+  "symbol_path": "srv*C:\\symbols",
+  "pause_mode": "per_query",
+  "transport": "stdio",
+  "host": "127.0.0.1",
+  "port": 8000,
+  "auth_token": null,
+  "timeouts": {
+    "attach_seconds": 30,
+    "call_seconds": 5,
+    "eval_seconds": 10
+  },
+  "output": {
+    "default_format": "text",
+    "max_depth": 4,
+    "max_children": 100,
+    "string_truncate": 200
+  }
+}

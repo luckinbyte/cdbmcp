@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Build artifacts (the test fixture — build it via tests/fixtures/build_with_msvc.bat)
+tests/fixtures/target.exe
+tests/fixtures/target.pdb
+tests/fixtures/*.exe
+tests/fixtures/*.pdb
+tests/fixtures/*.obj
+tests/fixtures/*.ilk
+tests/fixtures/build/
+
+# PDBs are large debug-info artifacts; never commit
+*.pdb
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local install scripts (kept on D:\, not part of the project)
+install_vs.ps1
+vs_buildtools.exe
